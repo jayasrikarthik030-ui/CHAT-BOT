@@ -1,0 +1,25 @@
+# Simple Chatbot
+
+print("ChatBot: Hello! Type 'bye' to exit.")
+
+while True:
+    user = input("You: ").lower()
+
+    if user == "hello" or user == "hi":
+        print("ChatBot: Hi! How are you?")
+    
+    elif "how are you" in user:
+        print("ChatBot: I'm fine. Thanks for asking!")
+    
+    elif "your name" in user:
+        print("ChatBot: My name is SimpleBot.")
+    
+    elif "college" in user:
+        print("ChatBot: Which college are you studying in?")
+    
+    elif user == "bye":
+        print("ChatBot: Goodbye! Have a nice day.")
+        break
+    
+    else:
+        print("ChatBot: Sorry, I don't understand that.")
